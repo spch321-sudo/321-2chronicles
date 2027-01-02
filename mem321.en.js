@@ -102,7 +102,7 @@ const MEM_BANK = {
        pic: "A man bound with a chain bows his head; at the other end of the chain a small door has opened a crack, and light shines through." },
   34: { ask: ["God said: when Josiah heard his words, what did he do, so that God heard him?", 27, 27], cloze: ["tender", "humbled yourself"],
        keys: [["Seek", "While he was yet young, Josiah began to seek after the God of David his father", "34:1–7"], ["Book", "While the house was being repaired, Hilkiah found the book of the LORD’s law given by Moses", "34:8–18"], ["Weep", "When the king heard the words of the law, he tore his clothes and wept before God", "34:19–33"]],
-       pic: "A boy stands in the temple, holding in his hands a scroll that has only just been found; his sleeve has been torn open by his own hand, and there is light in his eyes." },
+       pic: "A young king stands in the temple, holding in his hands a scroll that has only just been found; his sleeve has been torn open by his own hand, and there is light in his eyes." },
   35: { ask: ["Josiah said to the Levites: now whom are you to serve?", 3, 3], cloze: ["burden on your shoulders", "his people Israel"],
        keys: [["Encourage", "Josiah set the priests in their offices and encouraged them", "35:1–6"], ["Divisions", "The priests stood in their place, and the Levites by their divisions", "35:10–15"], ["Lament", "Josiah died, and Jeremiah lamented for him", "35:20–27"]],
        pic: "Row upon row of people, each standing in his own place and sharing the work of passing the offerings along; the king’s hand rests gently on the shoulder of one of them." },
